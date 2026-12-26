@@ -1,6 +1,6 @@
 # Hướng dẫn kiểm kê và cấu hình lại hệ sinh thái Claude (7 giai đoạn)
 
-Cập nhật: 2026-12-26 · khớp repo phiên bản 1.1.0 · Bản gốc: Claude Doc của người duy trì repo
+Cập nhật: 2026-12-26 · khớp repo phiên bản 1.1.1 · Bản gốc: Claude Doc của người duy trì repo
 
 ## Cách dùng tài liệu này
 
@@ -162,7 +162,7 @@ Trạng thái chỉ dùng 3 giá trị: Đã xong, Lệch, Chưa làm. Cuối b�
 
 **B2.4. Dựng kho trống**
 
-- Làm gì: tạo thư mục Drive gốc \[i13\], Google Sheet kho thẻ \[i14\], trang Notion gốc trong \[i15\]. Ghi ID các kho vào nhóm `kho` của `khai-bao.json`, không ghi vào skill. Kho chưa có trường trong mẫu (ví dụ Drive gốc, Sheet kho thẻ) thì thêm trường mới vào `kho` và báo người duy trì repo \[i22\]. Nếu GĐ0 đã thấy kho cũ: giữ và sửa cho đúng, không tạo trùng.
+- Làm gì: tạo thư mục Drive gốc \[i13\], Google Sheet kho thẻ \[i14\], trang Notion gốc trong \[i15\]. Ghi ID các kho vào nhóm `kho` của `khai-bao.json` (Drive gốc vào `kho.drive_goc`, Sheet kho thẻ vào `kho.sheet_the_vb`), không ghi vào skill. Kho khác chưa có trường trong mẫu thì thêm trường mới vào `kho` và báo người duy trì repo \[i22\]. Nếu GĐ0 đã thấy kho cũ: giữ và sửa cho đúng, không tạo trùng.
 - Kiểm tra thế nào: ghi thử 1 dòng vào Sheet, tạo thử 1 trang Notion con, rồi xoá dòng và trang thử (sau khi người dùng đồng ý).
 - Báo cáo gì: link và ID từng kho, kết quả ghi thử.
 

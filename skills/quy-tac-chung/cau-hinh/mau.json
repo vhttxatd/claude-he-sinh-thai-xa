@@ -25,6 +25,8 @@
   },
   "kho_nhan_su": "tri-thuc-dia-phuong/nhan-su/<ma-xa>.json",
   "kho": {
+    "drive_goc": "",
+    "sheet_the_vb": "",
     "notion_qlvb": "",
     "notion_todo": "",
     "notion_ban_giao": "",
@@ -33,6 +35,7 @@
     "notion_chi_bo_phan_cong": "",
     "notion_chi_bo_vb": ""
   },
+  "_ghi_chu_kho": "drive_goc: ID thư mục Drive gốc lưu văn bản (chuỗi sau /folders/ trong link). sheet_the_vb: ID Google Sheet kho thẻ văn bản (chuỗi giữa /d/ và /edit). Để trống trường nào không dùng.",
   "phien_ban_repo_cong_khai": "",
   "_ghi_chu_phien_ban": "Số VERSION của repo công khai đang áp dụng; AI so với VERSION mới nhất để đề xuất cập nhật."
 }
