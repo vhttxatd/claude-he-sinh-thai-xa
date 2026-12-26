@@ -1,0 +1,11 @@
+# Nhật ký thay đổi
+
+Mỗi lần cập nhật: tăng `VERSION` và thêm một mục ở đầu file. Định dạng: `## [phiên bản] - YYYY-MM-DD`, rồi các dòng `- Phần sửa: nội dung, ảnh hưởng gì cho người đang dùng`.
+Quy ước số: `x.y.z` — x đổi cấu trúc file khai báo (phải sửa khai-bao.json), y thêm/sửa quy trình hoặc thể thức, z sửa lỗi nhỏ.
+
+## [1.0.0] - 2026-12-26
+- Khởi tạo: 20 skill dùng biến `{{...}}` thay cho tên người dùng, cơ quan, lãnh đạo, ID kho.
+- File khai báo mẫu `skills/quy-tac-chung/cau-hinh/mau.json`; quy tắc chọn người theo ngày ký (`cau-hinh/README.md`).
+- Kho nhân sự theo thời gian `skills/tri-thuc-dia-phuong/nhan-su/` (mẫu của một xã, chỉ email công vụ).
+- Thể thức văn bản: code docx đọc khai báo, chọn người ký theo ngày; script kiểm tra đọc địa danh từ khai báo.
+- Cơ chế kiểm tra cập nhật hằng tháng: `quy-trinh/kiem-tra-cap-nhat.md`.
