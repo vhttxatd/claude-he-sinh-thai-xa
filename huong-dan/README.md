@@ -1,6 +1,6 @@
 # Hướng dẫn nhân bản
 
-Bộ hướng dẫn 7 giai đoạn (GĐ0 kiểm kê → GĐ6 Nexus) hiện ở dạng Claude Doc của người duy trì; bản Markdown sẽ được thêm vào thư mục này ở phiên bản sau.
+Bộ hướng dẫn đầy đủ: [`huong-dan-7-giai-doan.md`](huong-dan-7-giai-doan.md) (GĐ0 kiểm kê → GĐ6 Nexus, kèm kiểm tra cập nhật phiên bản). Claude ở tài khoản mới đọc file này trước, làm lần lượt, dừng xác nhận sau mỗi bước.
 
 Tóm tắt cách bắt đầu:
 1. Sao repo này về tài khoản/thư mục riêng của mình.
