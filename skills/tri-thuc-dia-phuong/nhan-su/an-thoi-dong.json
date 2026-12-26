@@ -122,8 +122,7 @@
       "ten": "PHÒNG HẠ TẦNG",
       "nguoiKyMacDinh": null,
       "tu_ngay": "2026-10-01",
-      "den_ngay": null,
-      "_ghi_chu": "ký hiệu HT chưa xác nhận"
+      "den_ngay": null
     },
     {
       "ma": "VP",
@@ -476,7 +475,10 @@
     "LN": "Ấp Lý Nhơn"
   },
   "nguoi_phat_ngon": {
-    "_ghi_chu": "Điền theo quyết định/quy chế phát ngôn của địa phương; chưa có dữ liệu xác nhận — hỏi người dùng.",
+    "_ghi_chu": "Mặc định người phát ngôn là Chủ tịch UBND xã (khoá chuTich, chọn theo ngày). Khi dùng, NHẮC người dùng cung cấp văn bản chính thức (quyết định/quy chế phát ngôn và cung cấp thông tin cho báo chí) để xác nhận; có văn bản thì ghi van_ban_can_cu và đổi người nếu khác mặc định.",
+    "mac_dinh_khoa": "chuTich",
+    "van_ban_can_cu": null,
+    "da_xac_nhan_bang_van_ban": false,
     "nguoi": [],
     "dien_thoai_cong_vu": null,
     "email_cong_vu": null

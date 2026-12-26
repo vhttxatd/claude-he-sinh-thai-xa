@@ -9,3 +9,4 @@ Quy ước số: `x.y.z` — x đổi cấu trúc file khai báo (phải sửa k
 - Kho nhân sự theo thời gian `skills/tri-thuc-dia-phuong/nhan-su/` (mẫu của một xã, chỉ email công vụ).
 - Thể thức văn bản: code docx đọc khai báo, chọn người ký theo ngày; script kiểm tra đọc địa danh từ khai báo.
 - Cơ chế kiểm tra cập nhật hằng tháng: `quy-trinh/kiem-tra-cap-nhat.md`.
+- Người phát ngôn: mặc định Chủ tịch UBND xã (`nguoi_phat_ngon.mac_dinh_khoa`), AI luôn nhắc người dùng cung cấp văn bản chính thức để xác nhận.

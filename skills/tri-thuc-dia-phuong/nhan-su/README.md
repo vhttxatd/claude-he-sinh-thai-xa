@@ -7,7 +7,7 @@ Mỗi địa phương một file `<ma-xa>.json`. Trường `kho_nhan_su` trong `
 | `chuc_danh_ky` | Người ký văn bản theo khoá (`chuTich`, `truongPhongVHXH`, `chuTriChiBoVHXH`...) | Code thể thức đọc khối này |
 | `don_vi` | Đơn vị ban hành VB, có hiệu lực theo ngày | Đơn vị giải thể: điền `den_ngay`, không xoá |
 | `can_bo` | Lãnh đạo, trưởng/phó đơn vị, hiệu trưởng, trưởng ấp | Tra cứu khi soạn Kính gửi, Nơi nhận, phân công |
-| `nguoi_phat_ngon` | Theo quy chế phát ngôn | Điền khi có quyết định |
+| `nguoi_phat_ngon` | Theo quy chế phát ngôn | Mặc định Chủ tịch UBND xã; luôn nhắc người dùng cung cấp văn bản chính thức để xác nhận |
 
 ## Quy tắc
 - `tu_ngay` / `den_ngay`: `YYYY-MM-DD`, `null` = chưa rõ (mở). Chọn theo ngày ký/ban hành VB.
