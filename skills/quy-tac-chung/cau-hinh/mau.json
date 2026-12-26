@@ -20,7 +20,8 @@
     "dia_danh": "",
     "ten_xa_ngoai": "",
     "tinh_tp": "",
-    "ma_ngan": ""
+    "ma_ngan": "",
+    "hau_to_mail": ""
   },
   "kho_nhan_su": "tri-thuc-dia-phuong/nhan-su/<ma-xa>.json",
   "kho": {

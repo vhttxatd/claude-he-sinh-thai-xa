@@ -3,6 +3,9 @@
 Mỗi lần cập nhật: tăng `VERSION` và thêm một mục ở đầu file. Định dạng: `## [phiên bản] - YYYY-MM-DD`, rồi các dòng `- Phần sửa: nội dung, ảnh hưởng gì cho người đang dùng`.
 Quy ước số: `x.y.z` — x đổi cấu trúc file khai báo (phải sửa khai-bao.json), y thêm/sửa quy trình hoặc thể thức, z sửa lỗi nhỏ.
 
+## [1.0.1] - 2026-12-26
+- xin-mail-cong-vu: thêm dòng văn phong, hướng dẫn đọc biến; hậu tố tên mail lấy từ biến mới `co_quan.hau_to_mail` (thêm trường này vào `khai-bao.json`, vd `atdong`).
+
 ## [1.0.0] - 2026-12-26
 - Khởi tạo: 20 skill dùng biến `{{...}}` thay cho tên người dùng, cơ quan, lãnh đạo, ID kho.
 - File khai báo mẫu `skills/quy-tac-chung/cau-hinh/mau.json`; quy tắc chọn người theo ngày ký (`cau-hinh/README.md`).
