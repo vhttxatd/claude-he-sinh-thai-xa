@@ -3,6 +3,9 @@
 Mỗi lần cập nhật: tăng `VERSION` và thêm một mục ở đầu file. Định dạng: `## [phiên bản] - YYYY-MM-DD`, rồi các dòng `- Phần sửa: nội dung, ảnh hưởng gì cho người đang dùng`.
 Quy ước số: `x.y.z` — x đổi cấu trúc file khai báo (phải sửa khai-bao.json), y thêm/sửa quy trình hoặc thể thức, z sửa lỗi nhỏ.
 
+## [1.1.0] - 2026-12-26
+- Hướng dẫn: thêm `huong-dan/huong-dan-7-giai-doan.md` (GĐ0 kiểm kê đến GĐ6 Nexus, mỗi giai đoạn có mục tiêu, bước Làm gì / Kiểm tra / Báo cáo, tiêu chí nghiệm thu). GĐ1-GĐ2 dùng `khai-bao.json` và kho nhân sự theo thời gian, không gắn cứng thông tin vào skill; thêm mục kiểm tra cập nhật phiên bản. Không phải sửa `khai-bao.json`.
+
 ## [1.0.1] - 2026-12-26
 - xin-mail-cong-vu: thêm dòng văn phong, hướng dẫn đọc biến; hậu tố tên mail lấy từ biến mới `co_quan.hau_to_mail` (thêm trường này vào `khai-bao.json`, vd `atdong`).
 
