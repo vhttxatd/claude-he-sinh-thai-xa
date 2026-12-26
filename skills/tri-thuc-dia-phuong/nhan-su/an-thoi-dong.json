@@ -1,0 +1,486 @@
+{
+  "_ghi_chu": "Kho nhân sự theo thời gian áp dụng. Chọn người theo ngày ký/ngày ban hành VB. tu_ngay/den_ngay null = chưa rõ (mở). Trùng hoặc thiếu người → hỏi người dùng. Chỉ ghi SĐT/email CÔNG VỤ, không ghi di động cá nhân.",
+  "ma_xa": "an-thoi-dong",
+  "cap_nhat": "2026-12-26",
+  "nguon": "Chức danh ký: config cũ + người dùng xác nhận 26/12/2026. Cán bộ: Nexus profiles 26/12/2026 (lãnh đạo, trưởng/phó đơn vị, hiệu trưởng, trưởng ấp; chỉ email công vụ, KHÔNG lấy profiles.dien_thoai).",
+  "chuc_danh_ky": {
+    "biThuDangUy": {
+      "chucDanh": "BÍ THƯ ĐẢNG ỦY, CHỦ TỊCH HĐND XÃ",
+      "chucDanhDay": null,
+      "nguoi": [
+        {
+          "ho_ten": "Cổ Thị Ngọc Điệp",
+          "tu_ngay": null,
+          "den_ngay": null
+        }
+      ]
+    },
+    "chuTich": {
+      "chucDanh": "CHỦ TỊCH",
+      "chucDanhDay": "TM. ỦY BAN NHÂN DÂN XÃ",
+      "nguoi": [
+        {
+          "ho_ten": "Trần Hoàng Vũ",
+          "tu_ngay": null,
+          "den_ngay": null
+        }
+      ]
+    },
+    "pctKinhTe": {
+      "chucDanh": "PHÓ CHỦ TỊCH",
+      "chucDanhDay": "KT. CHỦ TỊCH",
+      "nguoi": [
+        {
+          "ho_ten": "Phan Kim Anh",
+          "tu_ngay": null,
+          "den_ngay": null
+        }
+      ]
+    },
+    "pctVHXH": {
+      "chucDanh": "PHÓ CHỦ TỊCH",
+      "chucDanhDay": "KT. CHỦ TỊCH",
+      "nguoi": [
+        {
+          "ho_ten": "Nguyễn Minh Kha",
+          "tu_ngay": null,
+          "den_ngay": null
+        }
+      ]
+    },
+    "truongPhongVHXH": {
+      "chucDanh": "TRƯỞNG PHÒNG",
+      "chucDanhDay": null,
+      "nguoi": [
+        {
+          "ho_ten": "Nguyễn Văn Chính",
+          "tu_ngay": "2026-07-01",
+          "den_ngay": "2026-09-30"
+        },
+        {
+          "ho_ten": "Võ Thị Hoàng Yến",
+          "tu_ngay": "2026-10-01",
+          "den_ngay": null
+        }
+      ]
+    },
+    "phoPhongVHXH": {
+      "chucDanh": "PHÓ TRƯỞNG PHÒNG",
+      "chucDanhDay": null,
+      "tieuDeYKien": "Ý kiến của Phó Trưởng phòng",
+      "nguoi": [
+        {
+          "ho_ten": "Lê Quỳnh Như",
+          "tu_ngay": null,
+          "den_ngay": null
+        }
+      ]
+    },
+    "chuTriChiBoVHXH": {
+      "chucDanh": "BÍ THƯ / THAY BÍ THƯ CHI BỘ PHÒNG VHXH",
+      "chucDanhDay": "T/M CHI BỘ",
+      "nguoi": [
+        {
+          "ho_ten": "Nguyễn Văn Chính",
+          "chuc_danh_ky": "BÍ THƯ",
+          "tu_ngay": null,
+          "den_ngay": "2026-09-30"
+        },
+        {
+          "ho_ten": "Võ Thị Hoàng Yến",
+          "chuc_danh_ky": "THAY BÍ THƯ",
+          "tu_ngay": "2026-10-01",
+          "den_ngay": null
+        }
+      ]
+    }
+  },
+  "don_vi": [
+    {
+      "ma": "VHXH",
+      "ten": "PHÒNG VĂN HÓA - XÃ HỘI",
+      "nguoiKyMacDinh": "truongPhongVHXH",
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ma": "KT",
+      "ten": "PHÒNG KINH TẾ",
+      "nguoiKyMacDinh": null,
+      "tu_ngay": null,
+      "den_ngay": "2026-09-30"
+    },
+    {
+      "ma": "TCKH",
+      "ten": "PHÒNG TÀI CHÍNH - KẾ HOẠCH",
+      "nguoiKyMacDinh": null,
+      "tu_ngay": "2026-10-01",
+      "den_ngay": null
+    },
+    {
+      "ma": "HT",
+      "ten": "PHÒNG HẠ TẦNG",
+      "nguoiKyMacDinh": null,
+      "tu_ngay": "2026-10-01",
+      "den_ngay": null
+    },
+    {
+      "ma": "VP",
+      "ten": "VĂN PHÒNG HĐND VÀ UBND",
+      "nguoiKyMacDinh": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ma": "TTPVHCC",
+      "ten": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG",
+      "nguoiKyMacDinh": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    }
+  ],
+  "can_bo": [
+    {
+      "ho_ten": "Cổ Thị Ngọc Điệp",
+      "chuc_vu": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+      "don_vi": "DUXATD",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Phan Lê Hoài Phong",
+      "chuc_vu": "Phó Bí thư Đảng ủy",
+      "don_vi": "DUXATD",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Lê Văn Được",
+      "chuc_vu": "Phó Chủ tịch HĐND xã",
+      "don_vi": "HDND",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Phạm Quang Đồng",
+      "chuc_vu": "Phó Trưởng ban Kinh tế - Ngân sách HĐND",
+      "don_vi": "HDND",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Quãng Hữu Nghĩa",
+      "chuc_vu": "Phó Trưởng Ban Văn hóa - Xã hội HĐND",
+      "don_vi": "HDND",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Trần Hoàng Vũ",
+      "chuc_vu": "Chủ tịch UBND xã",
+      "don_vi": "UBND",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Phan Kim Anh",
+      "chuc_vu": "Phó Chủ tịch UBND xã",
+      "don_vi": "UBND",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Minh Kha",
+      "chuc_vu": "Phó Chủ tịch UBND xã",
+      "don_vi": "UBND",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Võ Hoàng Tâm",
+      "chuc_vu": "Trưởng phòng",
+      "don_vi": "VPĐU",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thành Phương",
+      "chuc_vu": "Chánh Văn phòng",
+      "don_vi": "VPUB",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thị Kim Liên",
+      "chuc_vu": "Phó Chánh Văn phòng",
+      "don_vi": "VPUB",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Văn Chính",
+      "chuc_vu": "Trưởng phòng",
+      "don_vi": "PVHXH",
+      "mail_cv": null,
+      "tu_ngay": "2026-07-01",
+      "den_ngay": "2026-09-30"
+    },
+    {
+      "ho_ten": "Võ Thị Hoàng Yến",
+      "chuc_vu": "Trưởng phòng",
+      "don_vi": "PVHXH",
+      "mail_cv": null,
+      "tu_ngay": "2026-10-01",
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Lê Quỳnh Như",
+      "chuc_vu": "Phó Trưởng phòng",
+      "don_vi": "PVHXH",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Văn Chính",
+      "chuc_vu": "Trưởng phòng",
+      "don_vi": "PTCKH",
+      "mail_cv": "nvchinh.atdong@tphcm.gov.vn",
+      "tu_ngay": "2026-10-01",
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thị Linh Phương",
+      "chuc_vu": "Trưởng phòng",
+      "don_vi": "PHATANG",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Võ Văn Phẳng",
+      "chuc_vu": "Phó Trưởng phòng",
+      "don_vi": "PHATANG",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Văn Công Quan",
+      "chuc_vu": "Quyền Giám đốc",
+      "don_vi": "TPVHCC",
+      "mail_cv": "vcquan.atdong@tphcm.gov.vn",
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thanh Thảo",
+      "chuc_vu": "Giám đốc",
+      "don_vi": "TTCU",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Võ Tấn Đức",
+      "chuc_vu": "Phó Giám đốc",
+      "don_vi": "TTCU",
+      "mail_cv": "vtduc.atdong@tphcm.gov.vn",
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Hồng Thái",
+      "chuc_vu": "Phó Trưởng Công an xã",
+      "don_vi": "COANX",
+      "mail_cv": "phthai.atdong@tphcm.gov.vn",
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thị Hồng Thanh",
+      "chuc_vu": "Phó Trưởng Công an xã",
+      "don_vi": "COANX",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Trần Công Lộc",
+      "chuc_vu": "Phó Chỉ huy trưởng Ban CHQS xã",
+      "don_vi": "BCHS",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Trương Văn Phao",
+      "chuc_vu": "Phó Giám đốc",
+      "don_vi": "TRAMYT",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thị Ngọc Hân",
+      "chuc_vu": "Hiệu trưởng",
+      "don_vi": "C0ATD",
+      "mail_cv": "ntnhan.0ln_cg@hcm.edu.vn",
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thị Thanh Thủy",
+      "chuc_vu": "Hiệu trưởng",
+      "don_vi": "C1ATD",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Quốc Phong",
+      "chuc_vu": "Hiệu trưởng",
+      "don_vi": "C2ATD",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Trần Thị Kim Chi",
+      "chuc_vu": "Hiệu trưởng",
+      "don_vi": "C0LN",
+      "mail_cv": "ttkchi.0dl_cg@hcm.edu.vn",
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Văn Thùa",
+      "chuc_vu": "Hiệu trưởng",
+      "don_vi": "C1LN",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Phạm Văn Công",
+      "chuc_vu": "Hiệu trưởng",
+      "don_vi": "C2LN",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thanh Long",
+      "chuc_vu": "Trưởng ấp",
+      "don_vi": "QX",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Văn Thắm",
+      "chuc_vu": "Trưởng ấp",
+      "don_vi": "AB",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Phan Thị Huyền Trang",
+      "chuc_vu": "Trưởng ấp",
+      "don_vi": "AD",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Văn Hóa",
+      "chuc_vu": "Trưởng ấp",
+      "don_vi": "RL",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Trần Thanh Sang",
+      "chuc_vu": "Trưởng ấp",
+      "don_vi": "DL",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thị Thanh Xuân",
+      "chuc_vu": "Trưởng ấp",
+      "don_vi": "LHH",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Phạm Thành Long",
+      "chuc_vu": "Trưởng ấp",
+      "don_vi": "LTB",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    },
+    {
+      "ho_ten": "Nguyễn Thành Lập",
+      "chuc_vu": "Trưởng ấp",
+      "don_vi": "LN",
+      "mail_cv": null,
+      "tu_ngay": null,
+      "den_ngay": null
+    }
+  ],
+  "ma_don_vi_nexus": {
+    "DUXATD": "Đảng ủy xã",
+    "HDND": "HĐND xã",
+    "UBND": "UBND xã",
+    "VPĐU": "Văn phòng Đảng ủy xã",
+    "VPUB": "Văn phòng HĐND và UBND",
+    "PVHXH": "Phòng Văn hóa - Xã hội",
+    "PTCKH": "Phòng Tài chính - Kế hoạch",
+    "PHATANG": "Phòng Hạ tầng",
+    "TPVHCC": "Trung tâm Phục vụ Hành chính công",
+    "TTCU": "Trung tâm Cung ứng DVC",
+    "COANX": "Công an xã",
+    "BCHS": "Ban Chỉ huy Quân sự xã",
+    "TRAMYT": "Trạm Y tế xã",
+    "C0ATD": "Trường MN An Thới Đông",
+    "C1ATD": "Trường TH An Thới Đông",
+    "C2ATD": "Trường THCS An Thới Đông",
+    "C0LN": "Trường MN Lý Nhơn",
+    "C1LN": "Trường TH Lý Nhơn",
+    "C2LN": "Trường THCS Lý Nhơn",
+    "QX": "Ấp Quảng Xuyên",
+    "AB": "Ấp An Bình",
+    "AD": "Ấp An Đông",
+    "RL": "Ấp Rạch Lá",
+    "DL": "Ấp Doi Lầu",
+    "LHH": "Ấp Lý Hòa Hiệp",
+    "LTB": "Ấp Lý Thái Bửu",
+    "LN": "Ấp Lý Nhơn"
+  },
+  "nguoi_phat_ngon": {
+    "_ghi_chu": "Mặc định người phát ngôn là Chủ tịch UBND xã (khoá chuTich, chọn theo ngày). Khi dùng, NHẮC người dùng cung cấp văn bản chính thức (quyết định/quy chế phát ngôn và cung cấp thông tin cho báo chí) để xác nhận; có văn bản thì ghi van_ban_can_cu và đổi người nếu khác mặc định.",
+    "mac_dinh_khoa": "chuTich",
+    "van_ban_can_cu": null,
+    "da_xac_nhan_bang_van_ban": false,
+    "nguoi": [],
+    "dien_thoai_cong_vu": null,
+    "email_cong_vu": null
+  }
+}

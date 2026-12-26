@@ -1,0 +1,7 @@
+# File khai bao rieng tu - khong bao gio day len repo cong khai
+skills/quy-tac-chung/cau-hinh/khai-bao.json
+khai-bao.json
+# File xuat thu
+**/output/
+*.docx
+node_modules/

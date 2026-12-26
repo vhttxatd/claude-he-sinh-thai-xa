@@ -1,0 +1,37 @@
+{
+  "_ghi_chu": "Mẫu file khai báo. Sao thành cau-hinh/khai-bao.json rồi điền giá trị của đơn vị mình. File đã điền là RIÊNG TƯ, không đưa lên repo công khai.",
+  "phien_ban_khai_bao": 1,
+  "cap_nhat": "",
+  "nguoi_dung": {
+    "ho_ten": "",
+    "ten_goi": "",
+    "chuc_vu": "",
+    "don_vi": "",
+    "ky_hieu_soan": ""
+  },
+  "co_quan": {
+    "ma_xa": "",
+    "ten_day_du": "",
+    "chu_quan_dong1": "",
+    "chu_quan_dong2": "",
+    "ban_hanh_dong1": "",
+    "ban_hanh_dong2": "",
+    "chu_quan_viet_tat": "",
+    "dia_danh": "",
+    "ten_xa_ngoai": "",
+    "tinh_tp": "",
+    "ma_ngan": ""
+  },
+  "kho_nhan_su": "tri-thuc-dia-phuong/nhan-su/<ma-xa>.json",
+  "kho": {
+    "notion_qlvb": "",
+    "notion_todo": "",
+    "notion_ban_giao": "",
+    "supabase_project": "",
+    "notion_chi_bo_trang": "",
+    "notion_chi_bo_phan_cong": "",
+    "notion_chi_bo_vb": ""
+  },
+  "phien_ban_repo_cong_khai": "",
+  "_ghi_chu_phien_ban": "Số VERSION của repo công khai đang áp dụng; AI so với VERSION mới nhất để đề xuất cập nhật."
+}

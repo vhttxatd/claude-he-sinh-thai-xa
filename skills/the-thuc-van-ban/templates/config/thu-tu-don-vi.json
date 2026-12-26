@@ -1,0 +1,118 @@
+{
+  "_ghiChu": "THỨ TỰ ĐƠN VỊ trong Kính gửi và Nơi nhận — người dùng chốt 14/10/2026. NGUỒN DUY NHẤT: config.js (kinhGuiBlock, signatureBlock) và scripts/kiem-tra-dinh-dang.py cùng đọc file này. Đơn vị xếp theo thứ tự nhóm từ trên xuống; nhận diện nhóm bằng mẫu (regex, không phân biệt hoa thường) — khớp nhóm ĐẦU TIÊN theo thứ tự dưới đây. Đơn vị không khớp nhóm nào → build/script báo LỖI: thêm mẫu vào đúng nhóm, không tự đoán vị trí. Nơi nhận văn bản UBND giữ 3 dòng cố định cuối: đơn vị tham mưu, VP: CVP, P.CVP, Lưu.",
+  "nhom": [
+    {
+      "ma": "capTren",
+      "ten": "Cấp trên, đơn vị yêu cầu",
+      "mau": [
+        "\\(để (báo cáo|b/c)\\)",
+        "^(Sở|Bộ|Cục|Ban Cơ yếu|Thành ủy|Văn phòng Thành ủy|Hội đồng nhân dân Thành phố|HĐND Thành phố|Ủy ban nhân dân Thành phố|UBND Thành phố|Văn phòng (Ủy ban nhân dân|UBND) Thành phố|Ban Chỉ đạo Thành phố|Thường trực Thành ủy)"
+      ]
+    },
+    {
+      "ma": "dangUy",
+      "ten": "Đảng ủy",
+      "mau": [
+        "Đảng ủy",
+        "Ban Xây dựng Đảng",
+        "Ủy ban Kiểm tra",
+        "^Ban Chỉ đạo"
+      ]
+    },
+    {
+      "ma": "hdnd",
+      "ten": "Hội đồng nhân dân",
+      "mau": [
+        "^(Thường trực )?(Hội đồng nhân dân|HĐND) xã"
+      ]
+    },
+    {
+      "ma": "lanhDaoUBND",
+      "ten": "Lãnh đạo UBND",
+      "mau": [
+        "^Chủ tịch",
+        "^(Thường trực )?(Ủy ban nhân dân|UBND) xã"
+      ]
+    },
+    {
+      "ma": "mttq",
+      "ten": "Ủy ban MTTQ Việt Nam",
+      "mau": [
+        "Mặt trận Tổ quốc",
+        "MTTQ"
+      ]
+    },
+    {
+      "ma": "doanThe",
+      "ten": "Các tổ chức Chính trị - Xã hội",
+      "mau": [
+        "Chính trị - Xã hội",
+        "Đoàn Thanh niên",
+        "Xã đoàn",
+        "Hội Liên hiệp Phụ nữ",
+        "Hội Phụ nữ",
+        "Hội Nông dân",
+        "Hội Cựu chiến binh"
+      ]
+    },
+    {
+      "ma": "coQuanChuyenMon",
+      "ten": "Các cơ quan chuyên môn",
+      "mau": [
+        "cơ quan chuyên môn",
+        "^Văn phòng (Hội đồng nhân dân|HĐND)",
+        "^Phòng "
+      ]
+    },
+    {
+      "ma": "suNghiep",
+      "ten": "Đơn vị sự nghiệp",
+      "mau": [
+        "^Trung tâm",
+        "Trạm Y tế"
+      ]
+    },
+    {
+      "ma": "vuTrang",
+      "ten": "Lực lượng vũ trang",
+      "mau": [
+        "Công an",
+        "Quân sự"
+      ]
+    },
+    {
+      "ma": "truongHoc",
+      "ten": "Trường học",
+      "mau": [
+        "^Trường ",
+        "^Các trường",
+        "trường học"
+      ]
+    },
+    {
+      "ma": "ap",
+      "ten": "Cấp ấp",
+      "mau": [
+        "Trưởng (các )?ấp",
+        "^Ấp ",
+        "Tổ Công nghệ số",
+        "Tổ CNSCĐ"
+      ]
+    },
+    {
+      "ma": "ngoai",
+      "ten": "Ngoài hệ thống (doanh nghiệp, đơn vị đồng hành)",
+      "mau": [
+        "doanh nghiệp",
+        "đồng hành",
+        "Ngân hàng",
+        "Bưu điện",
+        "Viettel",
+        "VNPT",
+        "Mobifone",
+        "Công ty",
+        "Hợp tác xã"
+      ]
+    }
+  ]
+}
